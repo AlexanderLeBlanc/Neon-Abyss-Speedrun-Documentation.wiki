@@ -6,10 +6,10 @@ Categories and their related guides will be located throughout this wiki, as wel
 **Please include version numbers before all listings to ensure consistency. Please include any screenshots or videos of strategies, glitches, etc. you can provide.**
 
 ## Table of Contents
-1. Getting Started
-    1. Tools
-    2. Game Requirements
-    3. Versions
-    4. Submitting Your Run
+1. [Getting Started](https://github.com/AlexanderLeBlanc/Neon-Abyss-Speedrun-Documentation/wiki/Getting-Started)
+    1. [Tools](https://github.com/AlexanderLeBlanc/Neon-Abyss-Speedrun-Documentation/wiki/Getting-Started#tools)
+    2. [Game Requirements](https://github.com/AlexanderLeBlanc/Neon-Abyss-Speedrun-Documentation/wiki/Getting-Started#game-requirements)
+    3. [Versions](https://github.com/AlexanderLeBlanc/Neon-Abyss-Speedrun-Documentation/wiki/Getting-Started#versions)
+    4. [Submitting Your Run](https://github.com/AlexanderLeBlanc/Neon-Abyss-Speedrun-Documentation/wiki/Getting-Started#submitting-your-run)
 2. 
     
