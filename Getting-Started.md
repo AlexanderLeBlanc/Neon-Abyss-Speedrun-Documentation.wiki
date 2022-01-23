@@ -1,5 +1,3 @@
-# Getting Started
-
 Most of the documentation provided throughout this wiki will focus on the *PC* release of Neon Abyss, and more specifically, the **Steam** version as it is the most up-to-date version of the game, and also provides access to experimental branches of the game to get a look into what may be in development. If you are playing on the **Epic Games** release, there are some known bugs that differ from **Steam** and you will be on a different version than **Steam**. This is due to the game having a different developer for the **Epic Games** release; more information can be found in the [Veewo Games Discord](https://discord.gg/veewo).
 
 This wiki will **NOT** teach you how to play Neon Abyss, and it is assumed you understand how to play the game from a casual standpoint before going any further. If you need general information about the game, check out the [Official Neon Abyss Fandom Wiki](https://neonabyss.fandom.com/wiki/Neon_Abyss_Wiki). We will be covering some mechanics of the game in-depth, but please do not rely on this as a tutorial for Neon Abyss.
