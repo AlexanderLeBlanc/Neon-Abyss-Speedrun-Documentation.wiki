@@ -1,4 +1,3 @@
-# Welcome to the Neon Abyss Speedrunning Wiki!
 This repository is meant to act as a guide for Neon Abyss runners and newcomers alike. Documentation will be created here to assist in learning, developing, and keeping record of the game.
 
 Categories and their related guides will be located throughout this wiki, as well as boss strategies, glitches/exploits, science and statistics. Please feel free to make contributions to this repository through new [Pull Requests](https://github.com/AlexanderLeBlanc/Neon-Abyss-Speedrun-Documentation/pulls). All documentation and any third-party tools will be accredited to the original poster, as such please include your preferred username or anonymous when making additions.
