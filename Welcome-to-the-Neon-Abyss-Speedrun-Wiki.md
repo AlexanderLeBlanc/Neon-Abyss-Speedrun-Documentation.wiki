@@ -1,5 +1,0 @@
-# Welcome to the Neon Abyss Speedrun Wiki!
-
-This repository is meant to act as a guide for runners of the game Neon Abyss. Documentation will be created here to assist in learning, developing, and keeping record of all categories. Each category's strategy and guide documentation will be located in a file named after the category. There will also be files created dedicated to lists of boss strategies, glitches/exploits, and statistics. Please feel free to make contributions to the documentation through the creation of new pull requests. All run technology and documentation will be accredited to the original poster(s), so please include your preferred username or anonymous when making additions.
-
-**Please include version numbers before all listings to ensure consistency. Please include any screenshots or videos of strategies, glitches, etc. you can provide.**
